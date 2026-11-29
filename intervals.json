@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:33:13.143224",
+  "generated_at": "2026-11-29T09:29:13.283754",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -1933,6 +1933,128 @@
           "zone": 1,
           "training_load": 1.344817,
           "decoupling": 68.10214
+        }
+      ]
+    },
+    {
+      "activity_id": "i215928703",
+      "date": "2026-11-29",
+      "type": "Ride",
+      "name": "Hijra Day 1: Makkah to Asfan",
+      "interval_summary": [
+        "2x 1m54s 308w",
+        "1x 3m46s 276w",
+        "1x 50s 346w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 18652,
+          "avg_power": 67,
+          "max_power": 443,
+          "avg_hr": 95,
+          "max_hr": 155,
+          "avg_cadence": 43.152554,
+          "zone": 1,
+          "training_load": 28.8163
+        },
+        {
+          "type": "WORK",
+          "label": "114s@308w80rpm",
+          "duration_secs": 113,
+          "avg_power": 297,
+          "max_power": 346,
+          "avg_hr": 159,
+          "max_hr": 171,
+          "avg_cadence": 77.27434,
+          "zone": 4,
+          "training_load": 2.8470647,
+          "decoupling": 1.7962677
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 60,
+          "avg_power": 311,
+          "max_power": 448,
+          "avg_hr": 158,
+          "max_hr": 163,
+          "avg_cadence": 78.03333,
+          "zone": 4,
+          "training_load": 1.5421013,
+          "decoupling": -6.1543927
+        },
+        {
+          "type": "WORK",
+          "label": "226s@276w83rpm",
+          "duration_secs": 226,
+          "avg_power": 276,
+          "max_power": 414,
+          "avg_hr": 159,
+          "max_hr": 165,
+          "avg_cadence": 83.168144,
+          "zone": 3,
+          "training_load": 4.9602194,
+          "decoupling": -9.08929
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1802,
+          "avg_power": 246,
+          "max_power": 572,
+          "avg_hr": 150,
+          "max_hr": 166,
+          "avg_cadence": 72.59307,
+          "zone": 3,
+          "training_load": 9.738669
+        },
+        {
+          "type": "WORK",
+          "label": "114s@308w80rpm",
+          "duration_secs": 115,
+          "avg_power": 318,
+          "max_power": 417,
+          "avg_hr": 164,
+          "max_hr": 167,
+          "avg_cadence": 81.791306,
+          "zone": 4,
+          "training_load": 3.0739102,
+          "decoupling": -4.991163
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4875,
+          "avg_power": 180,
+          "max_power": 583,
+          "avg_hr": 140,
+          "max_hr": 169,
+          "avg_cadence": 63.86991,
+          "zone": 2,
+          "training_load": 38.019955
+        },
+        {
+          "type": "WORK",
+          "label": "50s@346w79rpm",
+          "duration_secs": 50,
+          "avg_power": 346,
+          "max_power": 401,
+          "avg_hr": 162,
+          "max_hr": 165,
+          "avg_cadence": 79.0,
+          "zone": 5,
+          "training_load": 1.4603314,
+          "decoupling": -3.4672232
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2997,
+          "avg_power": 174,
+          "max_power": 597,
+          "avg_hr": 146,
+          "max_hr": 168,
+          "avg_cadence": 67.44301,
+          "zone": 2,
+          "training_load": 29.127224,
+          "decoupling": 15.892467
         }
       ]
     }
