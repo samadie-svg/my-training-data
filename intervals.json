@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:22:21.987248",
+  "generated_at": "2026-11-30T08:52:27.029677",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -1955,6 +1955,52 @@
           "zone": 2,
           "training_load": 29.127224,
           "decoupling": 15.892467
+        }
+      ]
+    },
+    {
+      "activity_id": "i216388032",
+      "date": "2026-11-30",
+      "type": "Ride",
+      "name": "Hijra Day 2: Asfan to Rabigh",
+      "interval_summary": [
+        "1x 87s 314w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 7627,
+          "avg_power": 92,
+          "max_power": 479,
+          "avg_hr": 103,
+          "max_hr": 135,
+          "avg_cadence": 53.84035,
+          "zone": 1,
+          "training_load": 17.329344
+        },
+        {
+          "type": "WORK",
+          "label": "87s@314w73rpm",
+          "duration_secs": 87,
+          "avg_power": 314,
+          "max_power": 405,
+          "avg_hr": 139,
+          "max_hr": 156,
+          "avg_cadence": 72.78161,
+          "zone": 4,
+          "training_load": 2.2508307,
+          "decoupling": 10.699798
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 10152,
+          "avg_power": 120,
+          "max_power": 700,
+          "avg_hr": 118,
+          "max_hr": 161,
+          "avg_cadence": 59.633316,
+          "zone": 1,
+          "training_load": 56.79597
         }
       ]
     }
