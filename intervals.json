@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:36:53.164975",
+  "generated_at": "2026-12-03T10:41:05.228929",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -1642,6 +1642,103 @@
           "avg_cadence": 61.62983,
           "zone": 1,
           "training_load": 57.740585
+        }
+      ]
+    },
+    {
+      "activity_id": "i217330874",
+      "date": "2026-12-02",
+      "type": "Ride",
+      "name": "Hijra Day 4: Hasaniya to Madinah",
+      "interval_summary": [
+        "1x 54s 405w",
+        "2x 11s 525w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 10822,
+          "avg_power": 124,
+          "max_power": 591,
+          "avg_hr": 108,
+          "max_hr": 165,
+          "avg_cadence": 65.454994,
+          "zone": 1,
+          "training_load": 44.43638
+        },
+        {
+          "type": "WORK",
+          "label": "54s@405w90rpm",
+          "duration_secs": 54,
+          "avg_power": 405,
+          "max_power": 668,
+          "avg_hr": 168,
+          "max_hr": 180,
+          "avg_cadence": 89.81481,
+          "zone": 6,
+          "training_load": 2.2993197,
+          "decoupling": 7.395726
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 419,
+          "avg_power": 205,
+          "max_power": 466,
+          "avg_hr": 143,
+          "max_hr": 176,
+          "avg_cadence": 77.37948,
+          "zone": 2,
+          "training_load": 5.9382086,
+          "decoupling": -14.308276
+        },
+        {
+          "type": "WORK",
+          "label": "11s@525w82rpm",
+          "duration_secs": 11,
+          "avg_power": 508,
+          "max_power": 624,
+          "avg_hr": 144,
+          "max_hr": 146,
+          "avg_cadence": 82.63636,
+          "zone": 7,
+          "training_load": 0.34558803,
+          "decoupling": 17.994968
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 21253,
+          "avg_power": 121,
+          "max_power": 614,
+          "avg_hr": 117,
+          "max_hr": 180,
+          "avg_cadence": 56.54147,
+          "zone": 1,
+          "training_load": 62.876663
+        },
+        {
+          "type": "WORK",
+          "label": "11s@525w82rpm",
+          "duration_secs": 10,
+          "avg_power": 541,
+          "max_power": 630,
+          "avg_hr": 157,
+          "max_hr": 171,
+          "avg_cadence": 82.0,
+          "zone": 7,
+          "training_load": 0.09070295,
+          "decoupling": 14.056838
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3785,
+          "avg_power": 39,
+          "max_power": 432,
+          "avg_hr": 97,
+          "max_hr": 180,
+          "avg_cadence": 25.797117,
+          "zone": 1,
+          "training_load": 6.4189067,
+          "decoupling": -20.304247
         }
       ]
     }
