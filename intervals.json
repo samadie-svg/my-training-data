@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:03:07.900073",
+  "generated_at": "2026-12-06T11:57:07.904747",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -1465,6 +1465,104 @@
           "avg_cadence": 69.82804,
           "zone": 2,
           "training_load": 72.18869
+        }
+      ]
+    },
+    {
+      "activity_id": "i218884778",
+      "date": "2026-12-06",
+      "type": "Ride",
+      "name": "Dubai Roadsters. Fast.",
+      "interval_summary": [
+        "1x 23s 473w",
+        "1x 64s 388w",
+        "1x 55s 375w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3326,
+          "avg_power": 184,
+          "max_power": 810,
+          "avg_hr": 140,
+          "max_hr": 178,
+          "avg_cadence": 71.499214,
+          "zone": 2,
+          "training_load": 46.94728,
+          "decoupling": -11.429238
+        },
+        {
+          "type": "WORK",
+          "label": "23s@473w83rpm",
+          "duration_secs": 23,
+          "avg_power": 473,
+          "max_power": 588,
+          "avg_hr": 154,
+          "max_hr": 161,
+          "avg_cadence": 82.695656,
+          "zone": 7,
+          "training_load": 0.48693347,
+          "decoupling": 14.64747
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1516,
+          "avg_power": 182,
+          "max_power": 676,
+          "avg_hr": 142,
+          "max_hr": 171,
+          "avg_cadence": 69.48092,
+          "zone": 2,
+          "training_load": 17.55247
+        },
+        {
+          "type": "WORK",
+          "label": "64s@388w91rpm",
+          "duration_secs": 64,
+          "avg_power": 388,
+          "max_power": 472,
+          "avg_hr": 171,
+          "max_hr": 178,
+          "avg_cadence": 90.671875,
+          "zone": 6,
+          "training_load": 2.466063,
+          "decoupling": -12.83139
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2943,
+          "avg_power": 183,
+          "max_power": 603,
+          "avg_hr": 143,
+          "max_hr": 180,
+          "avg_cadence": 68.72531,
+          "zone": 2,
+          "training_load": 43.320175,
+          "decoupling": -6.271492
+        },
+        {
+          "type": "WORK",
+          "label": "55s@375w83rpm",
+          "duration_secs": 55,
+          "avg_power": 375,
+          "max_power": 487,
+          "avg_hr": 170,
+          "max_hr": 180,
+          "avg_cadence": 82.89091,
+          "zone": 5,
+          "training_load": 1.9077629,
+          "decoupling": 20.539303
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4010,
+          "avg_power": 168,
+          "max_power": 627,
+          "avg_hr": 141,
+          "max_hr": 179,
+          "avg_cadence": 64.40829,
+          "zone": 1,
+          "training_load": 41.2061
         }
       ]
     }
