@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:19:52.216956",
+  "generated_at": "2026-12-17T07:38:45.692338",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -1497,6 +1497,65 @@
           "zone": 1,
           "training_load": 10.770055,
           "decoupling": -37.402103
+        }
+      ]
+    },
+    {
+      "activity_id": "i223789882",
+      "date": "2026-12-17",
+      "type": "Ride",
+      "name": "Rich",
+      "interval_summary": [
+        "1x 90s 324w",
+        "1x 13s 543w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1835,
+          "avg_power": 149,
+          "max_power": 629,
+          "avg_cadence": 63.47906,
+          "zone": 1,
+          "training_load": 12.299319
+        },
+        {
+          "type": "WORK",
+          "label": "90s@324w83rpm",
+          "duration_secs": 90,
+          "avg_power": 324,
+          "max_power": 433,
+          "avg_cadence": 82.666664,
+          "zone": 4,
+          "training_load": 2.7771227
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1959,
+          "avg_power": 154,
+          "max_power": 626,
+          "avg_cadence": 63.62725,
+          "zone": 1,
+          "training_load": 20.030283
+        },
+        {
+          "type": "WORK",
+          "label": "13s@543w74rpm",
+          "duration_secs": 13,
+          "avg_power": 543,
+          "max_power": 598,
+          "avg_cadence": 74.38461,
+          "zone": 7,
+          "training_load": 0.20269534
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 404,
+          "avg_power": 174,
+          "max_power": 582,
+          "avg_cadence": 66.071785,
+          "zone": 2,
+          "training_load": 5.118476
         }
       ]
     }
