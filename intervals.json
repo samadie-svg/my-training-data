@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:29:06.110851",
+  "generated_at": "2026-12-19T14:32:41.971918",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -1452,6 +1452,27 @@
           "zone": 2,
           "training_load": 67.58467,
           "decoupling": 3.8595653
+        }
+      ]
+    },
+    {
+      "activity_id": "i224776529",
+      "date": "2026-12-19",
+      "type": "Ride",
+      "name": "Jebel Jais: one more HC climb for 2026",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 17711,
+          "avg_power": 175,
+          "max_power": 794,
+          "avg_hr": 133,
+          "max_hr": 155,
+          "avg_cadence": 66.203354,
+          "zone": 2,
+          "training_load": 170.38548,
+          "decoupling": 0.9369358
         }
       ]
     }
