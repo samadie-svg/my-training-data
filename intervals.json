@@ -1,82 +1,10 @@
 {
-  "generated_at": "2026-12-24T20:40:21.136477",
+  "generated_at": "2026-12-25T00:49:53.461834",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i220708087",
-      "date": "2026-12-10",
-      "type": "Ride",
-      "name": "Z2 + Sprints",
-      "interval_summary": [
-        "2x 14s 678w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 4012,
-          "avg_power": 203,
-          "max_power": 865,
-          "avg_hr": 132,
-          "max_hr": 153,
-          "avg_cadence": 74.461914,
-          "zone": 2,
-          "training_load": 47.970684,
-          "decoupling": -1.5265666
-        },
-        {
-          "type": "WORK",
-          "label": "14s@678w80rpm",
-          "duration_secs": 15,
-          "avg_power": 680,
-          "max_power": 707,
-          "avg_hr": 138,
-          "max_hr": 143,
-          "avg_cadence": 81.0,
-          "zone": 7,
-          "training_load": 0.5232594,
-          "decoupling": -0.067434065
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 800,
-          "avg_power": 185,
-          "max_power": 631,
-          "avg_hr": 131,
-          "max_hr": 158,
-          "avg_cadence": 71.49586,
-          "zone": 2,
-          "training_load": 10.289116
-        },
-        {
-          "type": "WORK",
-          "label": "14s@678w80rpm",
-          "duration_secs": 12,
-          "avg_power": 676,
-          "max_power": 736,
-          "avg_hr": 138,
-          "max_hr": 143,
-          "avg_cadence": 79.583336,
-          "zone": 7,
-          "training_load": 0.44266063,
-          "decoupling": -3.8537536
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 350,
-          "avg_power": 201,
-          "max_power": 739,
-          "avg_hr": 137,
-          "max_hr": 157,
-          "avg_cadence": 78.174286,
-          "zone": 2,
-          "training_load": 6.6235547,
-          "decoupling": -11.928703
-        }
-      ]
-    },
     {
       "activity_id": "i221732338",
       "date": "2026-12-12",
