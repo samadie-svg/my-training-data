@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:34:35.380014",
+  "generated_at": "2026-12-31T11:37:31.560571",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -457,6 +457,156 @@
           "zone": 2,
           "training_load": 6.7123203,
           "decoupling": 14.664238
+        }
+      ]
+    },
+    {
+      "activity_id": "i230319260",
+      "date": "2026-12-31",
+      "type": "Ride",
+      "name": "Sharjah Road Cycling",
+      "interval_summary": [
+        "2x 14s 635w",
+        "1x 17s 581w",
+        "1x 22s 604w",
+        "1x 21s 542w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 940,
+          "avg_power": 164,
+          "max_power": 722,
+          "avg_hr": 129,
+          "max_hr": 153,
+          "avg_cadence": 65.11905,
+          "zone": 1,
+          "training_load": 9.864945,
+          "decoupling": 1.0026511
+        },
+        {
+          "type": "WORK",
+          "label": "14s@635w90rpm",
+          "duration_secs": 12,
+          "avg_power": 623,
+          "max_power": 694,
+          "avg_hr": 145,
+          "max_hr": 149,
+          "avg_cadence": 89.0,
+          "zone": 7,
+          "training_load": 0.3548333,
+          "decoupling": -2.5500605
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1011,
+          "avg_power": 150,
+          "max_power": 559,
+          "avg_hr": 133,
+          "max_hr": 161,
+          "avg_cadence": 66.554214,
+          "zone": 1,
+          "training_load": 8.924076,
+          "decoupling": -12.33567
+        },
+        {
+          "type": "WORK",
+          "label": "17s@581w96rpm",
+          "duration_secs": 17,
+          "avg_power": 581,
+          "max_power": 666,
+          "avg_hr": 144,
+          "max_hr": 151,
+          "avg_cadence": 95.52941,
+          "zone": 7,
+          "training_load": 0.5763467,
+          "decoupling": -6.170566
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 152,
+          "avg_power": 178,
+          "max_power": 575,
+          "avg_hr": 149,
+          "max_hr": 160,
+          "avg_cadence": 75.25,
+          "zone": 2,
+          "training_load": 2.766944,
+          "decoupling": -51.458603
+        },
+        {
+          "type": "WORK",
+          "label": "14s@635w90rpm",
+          "duration_secs": 15,
+          "avg_power": 646,
+          "max_power": 723,
+          "avg_hr": 151,
+          "max_hr": 157,
+          "avg_cadence": 90.26667,
+          "zone": 7,
+          "training_load": 0.55943984,
+          "decoupling": 0.46890292
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 961,
+          "avg_power": 122,
+          "max_power": 641,
+          "avg_hr": 130,
+          "max_hr": 164,
+          "avg_cadence": 70.417274,
+          "zone": 1,
+          "training_load": 8.239026,
+          "decoupling": -12.579206
+        },
+        {
+          "type": "WORK",
+          "label": "22s@604w91rpm",
+          "duration_secs": 22,
+          "avg_power": 604,
+          "max_power": 754,
+          "avg_hr": 134,
+          "max_hr": 148,
+          "avg_cadence": 90.77273,
+          "zone": 7,
+          "training_load": 0.8846623,
+          "decoupling": 3.4657683
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 107,
+          "avg_power": 161,
+          "max_power": 610,
+          "avg_hr": 151,
+          "max_hr": 163,
+          "avg_cadence": 79.16822,
+          "zone": 1,
+          "training_load": 2.7138958,
+          "decoupling": -71.667725
+        },
+        {
+          "type": "WORK",
+          "label": "21s@542w93rpm",
+          "duration_secs": 21,
+          "avg_power": 542,
+          "max_power": 659,
+          "avg_hr": 155,
+          "max_hr": 160,
+          "avg_cadence": 93.47619,
+          "zone": 7,
+          "training_load": 0.8223163,
+          "decoupling": -4.3939652
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1797,
+          "avg_power": 62,
+          "max_power": 498,
+          "avg_hr": 134,
+          "max_hr": 168,
+          "avg_cadence": 44.143677,
+          "zone": 1,
+          "training_load": 2.8956726
         }
       ]
     }
