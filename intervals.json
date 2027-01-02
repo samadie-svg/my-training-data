@@ -1,31 +1,10 @@
 {
-  "generated_at": "2027-01-01T22:16:14.120434",
+  "generated_at": "2027-01-02T02:50:11.841002",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i224286324",
-      "date": "2026-12-18",
-      "type": "Ride",
-      "name": "Xmas in Abu Dhabi \ud83c\udf84",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 5703,
-          "avg_power": 183,
-          "max_power": 679,
-          "avg_hr": 131,
-          "max_hr": 166,
-          "avg_cadence": 66.886116,
-          "zone": 2,
-          "training_load": 67.58467,
-          "decoupling": 3.8595653
-        }
-      ]
-    },
     {
       "activity_id": "i224776529",
       "date": "2026-12-19",
