@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:50:11.841002",
+  "generated_at": "2027-01-02T09:59:22.859792",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -527,6 +527,130 @@
           "avg_cadence": 44.143677,
           "zone": 1,
           "training_load": 2.8956726
+        }
+      ]
+    },
+    {
+      "activity_id": "i231197219",
+      "date": "2027-01-02",
+      "type": "Ride",
+      "name": "Doha",
+      "interval_summary": [
+        "2x 12s 571w",
+        "1x 24s 546w",
+        "1x 43s 508w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3947,
+          "avg_power": 220,
+          "max_power": 633,
+          "avg_hr": 141,
+          "max_hr": 169,
+          "avg_cadence": 77.34437,
+          "zone": 2,
+          "training_load": 62.554688,
+          "decoupling": 2.5517197
+        },
+        {
+          "type": "WORK",
+          "label": "12s@571w86rpm",
+          "duration_secs": 12,
+          "avg_power": 576,
+          "max_power": 621,
+          "avg_hr": 149,
+          "max_hr": 152,
+          "avg_cadence": 87.416664,
+          "zone": 7,
+          "training_load": 0.3249215,
+          "decoupling": 8.027987
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 420,
+          "avg_power": 218,
+          "max_power": 558,
+          "avg_hr": 149,
+          "max_hr": 162,
+          "avg_cadence": 82.21905,
+          "zone": 2,
+          "training_load": 6.716167,
+          "decoupling": -7.410307
+        },
+        {
+          "type": "WORK",
+          "label": "12s@571w86rpm",
+          "duration_secs": 11,
+          "avg_power": 565,
+          "max_power": 619,
+          "avg_hr": 152,
+          "max_hr": 156,
+          "avg_cadence": 84.72727,
+          "zone": 7,
+          "training_load": 0.31730664,
+          "decoupling": -5.2232146
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1391,
+          "avg_power": 172,
+          "max_power": 544,
+          "avg_hr": 139,
+          "max_hr": 161,
+          "avg_cadence": 76.92345,
+          "zone": 1,
+          "training_load": 13.550617,
+          "decoupling": 3.1391716
+        },
+        {
+          "type": "WORK",
+          "label": "24s@546w89rpm",
+          "duration_secs": 24,
+          "avg_power": 546,
+          "max_power": 714,
+          "avg_hr": 143,
+          "max_hr": 159,
+          "avg_cadence": 88.541664,
+          "zone": 7,
+          "training_load": 0.9197951,
+          "decoupling": 17.095543
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 76,
+          "avg_power": 236,
+          "max_power": 498,
+          "avg_hr": 164,
+          "max_hr": 174,
+          "avg_cadence": 67.22369,
+          "zone": 2,
+          "training_load": 2.818985,
+          "decoupling": 25.818098
+        },
+        {
+          "type": "WORK",
+          "label": "43s@508w82rpm",
+          "duration_secs": 43,
+          "avg_power": 508,
+          "max_power": 616,
+          "avg_hr": 172,
+          "max_hr": 180,
+          "avg_cadence": 82.325584,
+          "zone": 7,
+          "training_load": 2.1437283,
+          "decoupling": -6.892422
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 706,
+          "avg_power": 76,
+          "max_power": 513,
+          "avg_hr": 119,
+          "max_hr": 180,
+          "avg_cadence": 34.977013,
+          "zone": 1,
+          "training_load": 5.0614486
         }
       ]
     }
